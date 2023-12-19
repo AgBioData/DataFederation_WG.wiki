@@ -1,5 +1,6 @@
 # Data federation technology overview, aka 'The Table'
 
+## Table of Contents
   + [Faidare](#faidare)
   + [iRods](#irods)
   
@@ -23,11 +24,25 @@ increases findability of data; faciliates accessibility as data and metadata nee
 ### Cons
 Curating/structing data and metadata to follow the Brapi schema may take time
 ### Findability
-- F1: persistent identifiers are up to the providing database; F2: metadata description is up to the providing database; F3: URI is associated with the metadata; F4:; joint elasticsearch engine; 
+F1: persistent identifiers are up to the providing database; 
+F2: metadata description is up to the providing database; 
+F3: URI is associated with the metadata; 
+F4:; joint elasticsearch engine; 
 ### Accessibility
+A1.1: uses a standardised, open, freely available communication protocol;
+A1.2: not sure about authorization/authentication mechanism;
+A2: metadata persistence is up to the original data provider 
 ### Interoperability
+I1: language for knowledge representation: json;
+I2: not sure whether controlled vocabularies are required for all data;
+I3: not sure how cross-references are implemented (may depend on the original data source) 
 ### Reusability
+R1: metadata description is up to the providing database (I don't think it's required by faidaire); 
+R1.1: license is likely up to the providing database; 
+R1.2: provenance is available in Faidaire but detail is likely up to the providing database; 
+R1.3: Brapi requirement could help partially meet domain-specific metadata requirements 
 ### Example use case
+A database curating plant genotype, phenotype, germplasm data and metadata wants to make their data more findable by the scientific community 
 </details>
 
 ## iRods
