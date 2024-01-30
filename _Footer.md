@@ -1,4 +1,1 @@
-**Technologies to Explore**
-
-+ [Faidare](Faidare)
-+ [iRODS](iRODS)
+Created by the AgBioData Data Federation Training Working Group
