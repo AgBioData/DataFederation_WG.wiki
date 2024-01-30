@@ -1,7 +1,6 @@
 ## Data Federation Technology Overview
 
-+ [Home](Data-federation-technology-overview)
++ [Home](Home)
 
   + [Faidare](Faidare)
   + [iRODS](iRODS)
-  
