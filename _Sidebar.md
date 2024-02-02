@@ -1,6 +1,9 @@
 ## Data Federation Technology Overview
 
-+ [Home](Home)
+**[Home](Home)**
 
-  + [Faidare](Faidare)
-  + [iRODS](iRODS)
+[Faidare](Faidare)           
+[iRODS](iRODS)               
+[RDF (YARRRML/Shallot)](RDF) 
+[BrAPI](BrAPI)               
+[GraphQL](GraphQL) 
