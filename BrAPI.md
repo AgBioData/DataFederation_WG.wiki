@@ -31,7 +31,7 @@
 
   + Represents a domain specific standard, unlike other technologies which are used to define generic data structures
   + Community developed for solving specific Ag/Breeding related use cases
-  + Works well with existing databases
+  + Works well as an addon to existing databases and systems
 
 + **Cons**
 
@@ -41,29 +41,51 @@
 ## FAIR Principles
 
 + **Findability**
+  *Metadata and data should be easy to find for both humans and computers.*
 
-  + F1: Supports place holders for Persistent Unique Identifiers for key data types. DOI's are a recommended best practice in the community, but not enforced
-  + The BrAPI search schema and interface are used for findability
-  + Persistent identifiers are generally stored directly with the metadata records, linked to other data internally
-  + FAIDARE is the BrAPI enabled search engine, as well as custom interfaces as needed"
+  + [F1](https://www.go-fair.org/fair-principles/f1-meta-data-assigned-globally-unique-persistent-identifiers/): 
+    Supports place holders for Persistent Unique Identifiers for key data types. DOIs are a recommended best practice in the community, but not enforced
+  + [F2](https://www.go-fair.org/fair-principles/f2-data-described-rich-metadata/): 
+    The BrAPI search schema and interface are used for findability
+  + [F3](https://www.go-fair.org/fair-principles/f3-metadata-clearly-explicitly-include-identifier-data-describe/): 
+    Persistent identifiers are generally stored directly with the metadata records, linked to other data internally
+  + [F4](https://www.go-fair.org/fair-principles/f4-metadata-registered-indexed-searchable-resource/): 
+    FAIDARE is the BrAPI enabled search engine, as well as custom interfaces as needed"
 
 + **Accessibility**
+  *Once the user finds the required data, it should be clear how the data can be fully accessed.*
 
-  + A1: Data accessible using RESTful Web Services (HTTP) with JSON
-  + OAuth2 (OpenID) is the recommended best practice for auth
-  + Data longevity is not applicable for BrAPI
+  + [A1](https://www.go-fair.org/fair-principles/metadata-retrievable-identifier-standardised-communication-protocol/): 
+    Data accessible using RESTful Web Services (HTTP) with JSON
+  + [A1.1](https://www.go-fair.org/fair-principles/a1-1-protocol-open-free-universally-implementable/): 
+    OAuth2 (OpenID) is the recommended best practice for auth
+  + [A1.2](https://www.go-fair.org/fair-principles/a1-2-protocol-allows-authentication-authorisation-required/): 
+    Data longevity is not applicable for BrAPI
+  + [A2](https://www.go-fair.org/fair-principles/a2-metadata-accessible-even-data-no-longer-available/): 
+    Data longevity is not applicable for BrAPI
 
 + **Interoperability**
+  *The data should easily interoperate with other data, as well as applications for analysis, storage, and processing.*
 
-  + I1: JSON is used as the knowledge representation language
-  + Supports the use of general ontologies for data
-  + Metadata is partly BrAPI community vocabulary and partly pre-existing domain specific vocabularies (MIAPPE, MCPD, GA4GH Variants, GeoJSON, etc)
-  + BrAPI defines the complete data schema, can be mapped or converted to other schemas
+  + [I1](https://www.go-fair.org/fair-principles/i1-metadata-use-formal-accessible-shared-broadly-applicable-language-knowledge-representation/): 
+    JSON is used as the knowledge representation language
+  + [I2](https://www.go-fair.org/fair-principles/i2-metadata-use-vocabularies-follow-fair-principles/): 
+    Supports the use of general ontologies for data
+  + [I3](https://www.go-fair.org/fair-principles/i3-metadata-include-qualified-references-metadata/): 
+    Metadata is partly BrAPI community vocabulary and partly pre-existing domain specific vocabularies (MIAPPE, MCPD, GA4GH Variants, GeoJSON, etc). 
+    BrAPI defines the complete data schema, can be mapped or converted to other schemas
 
 + **Reusability**
+  *Metadata and data should be well-described so that they can be replicated and/or combined in different settings.*
 
-  + R1: Supports place holders for dataset license information, but has no best practice define for licensing.
-  + Supports place holders for external links, which can be used to indicate provenance, but has no best practice defined for provenance.
+  + [R1](https://www.go-fair.org/fair-principles/r1-metadata-richly-described-plurality-accurate-relevant-attributes/): 
+    Supports place holders for dataset license information, but has no best practice define for licensing.
+  + [R1.1](https://www.go-fair.org/fair-principles/r1-1-metadata-released-clear-accessible-data-usage-license/): 
+    Supports place holders for external links, which can be used to indicate provenance, but has no best practice defined for provenance.
+  + [R1.2](https://www.go-fair.org/fair-principles/r1-2-metadata-associated-detailed-provenance/): 
+    Supports place holders for external links, which can be used to indicate provenance, but has no best practice defined for provenance.
+  + [R1.3](https://www.go-fair.org/fair-principles/r1-3-metadata-meet-domain-relevant-community-standards/): 
+    Supports place holders for external links, which can be used to indicate provenance, but has no best practice defined for provenance.
 
 ## Example use cases
 
