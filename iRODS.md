@@ -1,5 +1,3 @@
-# iRods
-
 ## Table of Contents
 
 + [Documentation](#documentation)

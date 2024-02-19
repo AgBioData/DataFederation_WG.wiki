@@ -1,5 +1,3 @@
-# Blank Template Format
-
 ## Table of Contents
 
 + [Documentation](#documentation)

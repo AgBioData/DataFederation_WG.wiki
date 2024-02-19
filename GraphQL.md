@@ -1,5 +1,3 @@
-# GraphQL
-
 ## Table of Contents
 
 + [Documentation](#documentation)

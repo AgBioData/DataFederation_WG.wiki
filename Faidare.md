@@ -1,5 +1,3 @@
-# Faidare
-
 ## Table of Contents
 
 + [Documentation](#documentation)
