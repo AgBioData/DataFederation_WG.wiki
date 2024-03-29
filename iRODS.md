@@ -13,7 +13,7 @@
 
 + **Learn from an expert**
 
-  + A recorded presentation by X : <https://youtu.be/BIAxUzWDM_g>
+  + A recorded presentation by Nirav Merchant: <https://youtu.be/BIAxUzWDM_g>
 
 + **More Information**
 
@@ -28,7 +28,10 @@
 
 + **Pros**
 
-  + The most prominent feature of the data management system iRODS is the possibility to add customized metadata to all stored files, thus allowing researchers to track and manage their original input and results. 
+  + Data collections access through iRODS client   
+  + User-defined metadata can be assigned to data in addition to traditional system metadata
+  + Rule-based data and metadata management
+  + Secure collaboration through Tickets (controlled public access to data collections), Permissions (analogous to UNIX file system permissions), and Federation (Data federation among iRODS zones) 
 
 + **Cons**
 
@@ -40,37 +43,37 @@
 
   + [F1](https://www.go-fair.org/fair-principles/f1-meta-data-assigned-globally-unique-persistent-identifiers/) - *(Meta)data are assigned a globally unique and persistent identifier*
 
-
+While iRODS can likely include identifiers in custom metadata, it does not assign identifiers itself. 
 
   + [F2](https://www.go-fair.org/fair-principles/f2-data-described-rich-metadata/) - *Data are described with rich metadata (defined by R1 below)*
   
-
+iRODS allows users to define custom metadata.  
 
   + [F3](https://www.go-fair.org/fair-principles/f3-metadata-clearly-explicitly-include-identifier-data-describe/) - *Metadata clearly and explicitly include the identifier of the data they describe*
 
-
+Unknown. 
 
   + [F4](https://www.go-fair.org/fair-principles/f4-metadata-registered-indexed-searchable-resource/) - *(Meta)data are registered or indexed in a searchable resource*
 
-
+iRODS allows metadata search via the imeta and iquest commands.  
 
 + **Accessibility** - *Once the user finds the required data, it should be clear how the data can be fully accessed.*
 
   + [A1](https://www.go-fair.org/fair-principles/metadata-retrievable-identifier-standardised-communication-protocol/) - *(Meta)data are retrievable by their identifier using a standardized communications protocol*
 
-
+?
   
   + [A1.1](https://www.go-fair.org/fair-principles/a1-1-protocol-open-free-universally-implementable/) - *The protocol is open, free, and universally implementable*
     
-
+?
 
   + [A1.2](https://www.go-fair.org/fair-principles/a1-2-protocol-allows-authentication-authorisation-required/) - *The protocol allows for an authentication and authorization procedure, where necessary*
      
-
+iRODS allows for custom data permissions and access via Tickets, Permissions, and Federation. 
 
   + [A2](https://www.go-fair.org/fair-principles/a2-metadata-accessible-even-data-no-longer-available/) - *Metadata are accessible, even when the data are no longer available*
      
-
+?
 
 + **Interoperability** - *The data should easily interoperate with other data, as well as applications for analysis, storage, and processing.*
 
@@ -80,17 +83,17 @@
 
   + [I2](https://www.go-fair.org/fair-principles/i2-metadata-use-vocabularies-follow-fair-principles/) - *(Meta)data use vocabularies that follow FAIR principles*
      
-
+iRODS allows users to define custom metadata - as such iRODS can support metadata using vocabularies that follow FAIR principles.  
 
   + [I3](https://www.go-fair.org/fair-principles/i3-metadata-include-qualified-references-metadata/) - *(Meta)data include qualified references to other (meta)data*
      
-
+Including qualified references to other (meta)data is likely possible, but up to the user defining the metadata schema. 
 
 + **Reusability** - *Metadata and data should be well-described so that they can be replicated and/or combined in different settings.*
 
   + [R1](https://www.go-fair.org/fair-principles/r1-metadata-richly-described-plurality-accurate-relevant-attributes/) - *(Meta)data are richly described with a plurality of accurate and relevant attributes*
 
-
+Rich description is likely possible, but up to the user. 
 
   + [R1.1](https://www.go-fair.org/fair-principles/r1-1-metadata-released-clear-accessible-data-usage-license/) - *(Meta)data are released with a clear and accessible data usage license*
      
