@@ -8,6 +8,7 @@
 + [BrAPI](BrAPI) 
 + [GraphQL](GraphQL) 
 + [Globus](Globus) 
++ [SOLID](SOLID) 
 
 ## Summary Comparison Table
 
@@ -19,3 +20,4 @@
 | [BrAPI](BrAPI)     | [brapi.org](https://brapi.org)                          | 1 month - 4 months <br> depending on use case | Represents a domain specific standard, <br> Good as an addon to existing systems | Requires custom development work, <br> Requires mapping existing data |
 | [GraphQL](GraphQL) | [graphql.org](https://graphql.org)                      |                                               |                                                                                  |                                                                       |
 | [Globus](Globus)   | [globus.org](https://www.globus.org/)                   |                                               |                                                                                  |                                                                       |
+| [SOLID](SOLID)   | [solidproject.org](https://solidproject.org/)                   |                                               |                                                                                  |                                                                       |
