@@ -35,7 +35,7 @@
 
 + **Cons**
 
-  + iRODS appears to be geared towards storage of very large datasets, so is likely more overhead than needed for smaller data.
+  + iRODS is geared towards storage and analysis of very large datasets (flatfiles) by collaborative groups. It is likely not suitable for smaller datasets, or highly structured data (e.g. from databases), or for discovery of open (published) data. Also, setup and maintenance likely requires dedicated, trained staff.
 
 ## FAIR Principles
 
