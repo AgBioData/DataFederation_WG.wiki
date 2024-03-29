@@ -11,3 +11,5 @@
 ### [GraphQL](GraphQL) 
 
 ### [Globus](Globus) 
+
+### [SOLID](SOLID) 
