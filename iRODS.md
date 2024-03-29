@@ -35,7 +35,7 @@
 
 + **Cons**
 
-  + 
+  + iRODS appears to be geared towards storage of very large datasets, so is likely more overhead than needed for smaller data.
 
 ## FAIR Principles
 
@@ -52,7 +52,7 @@
 
   + [F3](https://www.go-fair.org/fair-principles/f3-metadata-clearly-explicitly-include-identifier-data-describe/) - *Metadata clearly and explicitly include the identifier of the data they describe*
 
-  Unknown. 
+  ? 
 
   + [F4](https://www.go-fair.org/fair-principles/f4-metadata-registered-indexed-searchable-resource/) - *(Meta)data are registered or indexed in a searchable resource*
 
@@ -99,7 +99,7 @@
 
   + [R1.1](https://www.go-fair.org/fair-principles/r1-1-metadata-released-clear-accessible-data-usage-license/) - *(Meta)data are released with a clear and accessible data usage license*
      
-  ?
+  Associating a data usage license is likely possible, and up to the user.
 
   + [R1.2](https://www.go-fair.org/fair-principles/r1-2-metadata-associated-detailed-provenance/) - *(Meta)data are associated with detailed provenance*
      
