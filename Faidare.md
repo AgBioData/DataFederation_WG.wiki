@@ -66,7 +66,7 @@
 
   + [A1.2](https://www.go-fair.org/fair-principles/a1-2-protocol-allows-authentication-authorisation-required/) - *The protocol allows for an authentication and authorization procedure, where necessary*
      
-    ? The primary use case for FAIDARE is for published/public data.
+    The primary use case for FAIDARE is for published/public data - therefore, authentication and authorization should not be necessary.
 
   + [A2](https://www.go-fair.org/fair-principles/a2-metadata-accessible-even-data-no-longer-available/) - *Metadata are accessible, even when the data are no longer available*
      
