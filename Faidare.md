@@ -9,7 +9,7 @@
 
 + **Technology Description**
 
-  + (From <https://urgi.versailles.inrae.fr/faidare/about>) The purpose of this portal is to facilitate the discoverability of public data on plant biology from a federation of established data repositories. It is based on the Breeding API (BrAPI) specifications and facilitates the access to genotype and phenotype datasets for crop and forest plants through an easy to use web interface. It also provides a standard interface that can be accessed programmatically through web services. It is an extension of the generic Data-Discovery portal, a web portal that allows finding any type of data across several databases through a lightweight keyword based search. FAIDARE offers more detailed search and data retrieval capabilities and it takes advantage of the growing adoption of the BrAPI.
+  + (From https://urgi.versailles.inrae.fr/faidare/about) The purpose of this portal is to facilitate the discoverability of public data on plant biology from a federation of established data repositories. It indexes any type of data using a generic approach, hence providing full text search capabilities and general filters (species, datatype, source). In addition, it provides BrAPI enabled data repositories more specialized filters for germplasms and phenomic or genetic studies. Its data model relies on the  Breeding API (BrAPI) specifications and facilitates the access to crop and forest plants dataset through an easy to use web interface. It also provides a standard interface that can be accessed programmatically through web services.
 
 + **Learn from an expert**
 
@@ -23,9 +23,9 @@
 
 + **Cost to setup**
 
-  + The cost of joining the existing federation greatly depends on the level of technical expertise and resource available. Could be anywhere from one week to 6 months worth of work.
-  + Independently setting up the data-discovery software: software is free, setup and maintenance costs unknown. 
-  + Both options will likely incur costs related to metadata curation.
+  + The cost of joining the existing federation (FAIDARE) greatly depends on the level of technical expertise and resources available. This could be anywhere from one week to 6 months worth of work. See https://urgi.versailles.inrae.fr/faidare/join 
+  + Independently setting up the data-discovery software: software is free. You must set up an Elasticsearch cluster and then deploy the application using the self executing jar and embedded tomcat.  Maintenance cost depends on the volume of metadata but should be reasonable.  
+  + Both options will incur costs related to metadata curation.
 
 + **Pros**
 
@@ -35,7 +35,8 @@
 
 + **Cons**
 
-  + Curating/structuring data and metadata to follow the Brapi schema may take time
+  + Curating/structuring data and metadata to follow the BrAPI schema may take time.
+  + Using the generic indexing is an efficient workaround if the BrAPI endpoint development is too costly.
 
 ## FAIR Principles
 
@@ -52,11 +53,11 @@
 
   + [F3](https://www.go-fair.org/fair-principles/f3-metadata-clearly-explicitly-include-identifier-data-describe/) - *Metadata clearly and explicitly include the identifier of the data they describe*
 
-    A URI is associated with the metadata.
+    URIs are associated with data resources, mainly using germplasmPUI and studyPUI.
 
   + [F4](https://www.go-fair.org/fair-principles/f4-metadata-registered-indexed-searchable-resource/) - *(Meta)data are registered or indexed in a searchable resource*
 
-    Faidare provides a joint elasticsearch engine.
+    Faidare uses a joint elasticsearch engine and is per nature a searchable source.
 
 + **Accessibility** - *Once the user finds the required data, it should be clear how the data can be fully accessed.*
 
@@ -70,7 +71,7 @@
 
   + [A2](https://www.go-fair.org/fair-principles/a2-metadata-accessible-even-data-no-longer-available/) - *Metadata are accessible, even when the data are no longer available*
      
-    Metadata persistence is the responsibility of the original data provider.
+    Metadata and data persistence is the responsibility of the original data provider.
 
 + **Interoperability** - *The data should easily interoperate with other data, as well as applications for analysis, storage, and processing.*
 
@@ -94,15 +95,15 @@
 
   + [R1.1](https://www.go-fair.org/fair-principles/r1-1-metadata-released-clear-accessible-data-usage-license/) - *(Meta)data are released with a clear and accessible data usage license*
      
-    FAIDARE can likely display a license, but generating it is up to the providing database.
+    FAIDARE gives access to datasets that have their own license.  Generating the license is up to the providing database.
 
   + [R1.2](https://www.go-fair.org/fair-principles/r1-2-metadata-associated-detailed-provenance/) - *(Meta)data are associated with detailed provenance*
      
-    Provenance can be displayed in FAIDARE, but generating it is likely up to the providing database.
+    Provenance description is up to the providing database.
 
   + [R1.3](https://www.go-fair.org/fair-principles/r1-3-metadata-meet-domain-relevant-community-standards/) - *(Meta)data meet domain-relevant community standards*
 
-    BrAPI requirement helps partially meet domain-specific metadata requirements.
+    The BrAPI requirement helps meet domain-specific metadata requirements.
 
 ## Example use cases
 
