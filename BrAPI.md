@@ -38,6 +38,16 @@
   + Requires mapping existing data into the standard (rather then just defining the structure of existing data). The mapping process can be complicated and is not always a 1-to-1 match
   + The small/moderate sized community means there are less resources available for support and development
 
+## Example use cases
+
++ Connect application to database using a standard 
+
+  + Build a single application that can access multiple data sources the same way (FIeld Book App, BrAPPs, QBMS, etc)
+
++ Transfer data between systems 
+
+  + Synchronize data between databases (brapi-sync) in an automated and standardized way
+
 ## FAIR Principles
 
 + **Findability** - *Metadata and data should be easy to find for both humans and computers.*
@@ -110,13 +120,3 @@
   + [R1.3](https://www.go-fair.org/fair-principles/r1-3-metadata-meet-domain-relevant-community-standards/) - *(Meta)data meet domain-relevant community standards*
      
     Supports place holders for external links, which can be used to indicate provenance, but has no best practice defined for provenance.
-
-## Example use cases
-
-+ Connect application to database using a standard 
-
-  + Build a single application that can access multiple data sources the same way (FIeld Book App, BrAPPs, QBMS, etc)
-
-+ Transfer data between systems 
-
-  + Synchronize data between databases (brapi-sync) in an automated and standardized way

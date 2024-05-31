@@ -41,6 +41,12 @@
 
   + iRODS is geared towards storage and analysis of very large datasets (flatfiles) by collaborative groups. It is likely not suitable for smaller datasets, or highly structured data (e.g. from databases), or for discovery of open (published) data. Also, setup and maintenance likely requires dedicated, trained staff.
 
+## Example use cases
+
++ Use Case
+
+  + A consortium generates large-scale plant phenotyping datasets, and needs to automate ingest, provide granular access to the data for different user types, associate detailed provenance information with the data processing, storage, and data access.
+
 ## FAIR Principles
 
 + **Findability** - *Metadata and data should be easy to find for both humans and computers.*
@@ -112,9 +118,3 @@
   + [R1.3](https://www.go-fair.org/fair-principles/r1-3-metadata-meet-domain-relevant-community-standards/) - *(Meta)data meet domain-relevant community standards*
      
   Metadata adherence to domain-relevant community standards is possible, and up to the user / administrator.
-
-## Example use cases
-
-+ Use Case
-
-  + A consortium generates large-scale plant phenotyping datasets, and needs to automate ingest, provide granular access to the data for different user types, associate detailed provenance information with the data processing, storage, and data access.

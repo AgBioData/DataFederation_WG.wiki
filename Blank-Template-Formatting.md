@@ -35,6 +35,14 @@
 
   + 
 
+
+## Example use cases
+
++ Use Case
+
+  + Use Case
+
+
 ## FAIR Principles
 
 + **Findability** - *Metadata and data should be easy to find for both humans and computers.*
@@ -104,9 +112,3 @@
   + [R1.3](https://www.go-fair.org/fair-principles/r1-3-metadata-meet-domain-relevant-community-standards/) - *(Meta)data meet domain-relevant community standards*
      
 
-
-## Example use cases
-
-+ Use Case
-
-  + Use Case

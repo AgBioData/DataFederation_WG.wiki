@@ -9,21 +9,21 @@
 
 + **Technology Description**
 
-  + 
+  + Globus, developed at the University of Chicago, is a comprehensive toolkit for building and managing large datasets. It provides essential tools for secure authentication, job management, data transfer, and resource discovery across distributed computing environments. Widely used in scientific research and beyond, Globus facilitates seamless collaboration and efficient utilization of computing and data resources on a global scale.
 
 + **Learn from an expert**
 
-  + 
+  + Recorded presentation from Natasha Pavlovikj: <https://youtu.be/VduJropUrOw>
 
 + **More Information**
 
-  + 
+  + <https://www.globus.org>
 
 ## Pros and Cons
 
 + **Cost to setup**
 
-  + 
+  + Many features of Globus are freely available for academic and research purposes. Advanced features are available through a subscription based service. 
 
 + **Pros**
 
@@ -32,6 +32,12 @@
 + **Cons**
 
   + 
+
+## Example use cases
+
++ Use Case
+
+  + Use Case
 
 ## FAIR Principles
 
@@ -101,10 +107,3 @@
 
   + [R1.3](https://www.go-fair.org/fair-principles/r1-3-metadata-meet-domain-relevant-community-standards/) - *(Meta)data meet domain-relevant community standards*
      
-
-
-## Example use cases
-
-+ Use Case
-
-  + Use Case

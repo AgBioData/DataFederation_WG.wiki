@@ -15,7 +15,7 @@
 
 + **Learn from an expert**
 
-  + <https://youtu.be/_cPAzI6lm6k>
+  + Recorded presentation from Asis Halab: <https://youtu.be/_cPAzI6lm6k>
 
 + **More Information**
 
@@ -46,6 +46,12 @@
   + Space complexity for multi record read (or write) requests
   + Time complexity
 
+## Example use cases
+
++ Use Case
+
+  + Use Case
+
 ## FAIR Principles
 
 + **Findability** - *Metadata and data should be easy to find for both humans and computers.*
@@ -75,9 +81,3 @@
   + [R1](https://www.go-fair.org/fair-principles/r1-metadata-richly-described-plurality-accurate-relevant-attributes/) - *(Meta)data are richly described with a plurality of accurate and relevant attributes*
 
     The schema supports the detail description of edges, relations, etc
-
-## Example use cases
-
-+ Use Case
-
-  + Use Case

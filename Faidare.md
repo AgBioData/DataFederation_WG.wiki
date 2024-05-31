@@ -9,7 +9,7 @@
 
 + **Technology Description**
 
-  + (From https://urgi.versailles.inrae.fr/faidare/about) The purpose of this portal is to facilitate the discoverability of public data on plant biology from a federation of established data repositories. It indexes any type of data using a generic approach, hence providing full text search capabilities and general filters (species, datatype, source). In addition, it provides BrAPI enabled data repositories more specialized filters for germplasms and phenomic or genetic studies. Its data model relies on the  Breeding API (BrAPI) specifications and facilitates the access to crop and forest plants dataset through an easy to use web interface. It also provides a standard interface that can be accessed programmatically through web services.
+  + (From <https://urgi.versailles.inrae.fr/faidare/about>) The purpose of this portal is to facilitate the discoverability of public data on plant biology from a federation of established data repositories. It indexes any type of data using a generic approach, hence providing full text search capabilities and general filters (species, datatype, source). In addition, it provides BrAPI enabled data repositories more specialized filters for germplasm and phenomic or genetic studies. Its data model relies on the  Breeding API (BrAPI) specifications and facilitates the access to crop and forest plants dataset through an easy to use web interface. It also provides a standard interface that can be accessed programmatically through web services.
 
 + **Learn from an expert**
 
@@ -38,8 +38,17 @@
   + Curating/structuring data and metadata to follow the BrAPI schema may take time.
   + Using the generic indexing is an efficient workaround if the BrAPI endpoint development is too costly.
 
-## FAIR Principles
+## Example use cases
 
++ Joining the existing federation
+
+  + A database curating plant genotype, phenotype, germplasm data and metadata wants to make their data more findable by the scientific community.
+
++ Establishing a new federation 
+
+  + A group of data repositories with similar data types want to have a system for searching across all resources simultaneously. 
+
+## FAIR Principles
 
 + **Findability** - *Metadata and data should be easy to find for both humans and computers.*
 
@@ -104,13 +113,3 @@
   + [R1.3](https://www.go-fair.org/fair-principles/r1-3-metadata-meet-domain-relevant-community-standards/) - *(Meta)data meet domain-relevant community standards*
 
     The BrAPI requirement helps meet domain-specific metadata requirements.
-
-## Example use cases
-
-+ Joining the existing federation
-
-  + A database curating plant genotype, phenotype, germplasm data and metadata wants to make their data more findable by the scientific community.
-
-+ Establishing a new federation 
-
-  + A group of data repositories with similar data types want to have a system for searching across all resources simultaneously. 

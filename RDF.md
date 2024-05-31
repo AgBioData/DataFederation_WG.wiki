@@ -38,6 +38,12 @@
   + The usage of limited, pre-approved queries requires of an organism that checks if the requirements from all stakeholders are met
   + Semantic models can be hard to set-up.
 
+## Example use cases
+
++ Sharing Limited by International Treaties
+
+  + A research center wants to share phenotipic experiment and -omics data, but needs to do so in compliance with the international treaties that govern the sharing of that kind of information
+
 ## FAIR Principles
 
 + **Findability** - *Metadata and data should be easy to find for both humans and computers.*
@@ -79,9 +85,3 @@
   + [R1.3](https://www.go-fair.org/fair-principles/r1-3-metadata-meet-domain-relevant-community-standards/) - *(Meta)data meet domain-relevant community standards*
      
     RDF is very flexible, allowing data structures to conform to community standards 
-
-## Example use cases
-
-+ Sharing Limited by International Treaties
-
-  + A research center wants to share phenotipic experiment and -omics data, but needs to do so in compliance with the international treaties that govern the sharing of that kind of information
