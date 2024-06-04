@@ -15,7 +15,7 @@
 
 + **Learn from an expert**
 
-  + <https://youtu.be/c8fZaGU3d0A>
+  + Recorded presentation from Mark Wilkinson: <https://youtu.be/c8fZaGU3d0A>
 
 + **More Information**
 

@@ -17,7 +17,7 @@
 
 + **More Information**
 
-  + <https://www.globus.org>
+  + The Globus official website: <https://www.globus.org>
 
 ## Pros and Cons
 

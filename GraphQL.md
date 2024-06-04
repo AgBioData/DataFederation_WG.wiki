@@ -19,7 +19,9 @@
 
 + **More Information**
 
-  + <https://graphql.org/>
+  + The GraphQL official site: <https://graphql.org/>
+  + THe Zendro Project: <https://zendro-dev.github.io/>
+  + Zendro and BrAPI: <https://github.com/LzLang/Zendro-Converter>
 
 ## Pros and Cons
 
