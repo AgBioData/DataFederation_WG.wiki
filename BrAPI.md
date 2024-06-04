@@ -2,14 +2,14 @@
 
 + [Documentation](#documentation)
 + [Pros and Cons](#pros-and-cons)
-+ [FAIR Principles](#fair-principles)
 + [Example use cases](#example-use-cases)
++ [FAIR Principles](#fair-principles)
 
 ## Documentation
 
 + **Technology Description**
 
-  + The Breeding API (BrAPI) project is an effort to enable interoperability among plant breeding databases. BrAPI is a standardized RESTful web service API specification for communicating plant breeding data. This community driven standard is free to be used by anyone interested in plant breeding data management.
+  + The Breeding API (BrAPI) project is an effort to enable interoperability among plant breeding databases. BrAPI is a standardized RESTful web service API specification for communicating plant breeding data. This community driven standard is free to be used by anyone interested in plant breeding data management. Any time two agricultural applications need to communicate data programmatically, BrAPI can provide a common language both applications can understand without much effort. Organizations can use BrAPI to share data, as well as sharing BrAPI compatible applications. 
 
 + **Learn from an expert**
 
@@ -29,7 +29,7 @@
 
 + **Pros**
 
-  + Represents a domain specific standard, unlike other technologies which are used to define generic data structures
+  + Represents an ag/breeding domain specific tool, unlike other technologies with generic data structures
   + Community developed for solving specific Ag/Breeding related use cases
   + Works well as an addon to existing databases and systems
 
@@ -42,11 +42,11 @@
 
 + Connect application to database using a standard 
 
-  + Build a single application that can access multiple data sources the same way (FIeld Book App, BrAPPs, QBMS, etc)
+  + Build a single application that can access multiple data sources the same way. For example, the QBMS R Package can pull data from a phenotypic database and a genotypic database, both via BrAPI. This is data, pulled programmatically from two (or more) unrelated sources, formatted in the same way, ready for analysis.
 
 + Transfer data between systems 
 
-  + Synchronize data between databases (brapi-sync) in an automated and standardized way
+  + Synchronize (meta)data between databases in an automated and standardized way. Automated processes can be written to maintain links or copies of data in multiple sources, for multiple user audiences. As an example, the "Brapi-Sync" tool facilitates the automated transfer of whole studies between databases, allowing private data in one system to be published in another. 
 
 ## FAIR Principles
 

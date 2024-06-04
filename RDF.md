@@ -2,8 +2,8 @@
 
 + [Documentation](#documentation)
 + [Pros and Cons](#pros-and-cons)
-+ [FAIR Principles](#fair-principles)
 + [Example use cases](#example-use-cases)
++ [FAIR Principles](#fair-principles)
 
 ## Documentation
 

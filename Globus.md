@@ -2,8 +2,8 @@
 
 + [Documentation](#documentation)
 + [Pros and Cons](#pros-and-cons)
-+ [FAIR Principles](#fair-principles)
 + [Example use cases](#example-use-cases)
++ [FAIR Principles](#fair-principles)
 
 ## Documentation
 
@@ -23,15 +23,19 @@
 
 + **Cost to setup**
 
-  + Many features of Globus are freely available for academic and research purposes. Advanced features are available through a subscription based service. 
+  + Many features of Globus are freely available for academic and research purposes. 
+  + Advanced features are available through a subscription based service. 
 
 + **Pros**
 
-  + 
+  + Fully distributed data architecture
+  + Strong emphasis on data sharing and data transfer
+  + Well suited for large datasets and large files
 
 + **Cons**
 
-  + 
+  + Built for file sharing, not database access
+  + Not useful for data discovery, you must already know about a dataset from a different source to access it
 
 ## Example use cases
 

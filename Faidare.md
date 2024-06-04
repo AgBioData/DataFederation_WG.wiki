@@ -2,8 +2,8 @@
 
 + [Documentation](#documentation)
 + [Pros and Cons](#pros-and-cons)
-+ [FAIR Principles](#fair-principles)
 + [Example use cases](#example-use-cases)
++ [FAIR Principles](#fair-principles)
 
 ## Documentation
 
@@ -23,30 +23,31 @@
 
 + **Cost to setup**
 
-  + The cost of joining the existing federation (FAIDARE) greatly depends on the level of technical expertise and resources available. This could be anywhere from one week to 6 months worth of work. See https://urgi.versailles.inrae.fr/faidare/join 
+  + The cost of joining the existing federation (FAIDARE) greatly depends on the level of technical expertise and resources available. This could be anywhere from one week to 6 months worth of work. See <https://urgi.versailles.inrae.fr/faidare/join> 
   + Independently setting up the data-discovery software: software is free. You must set up an Elasticsearch cluster and then deploy the application using the self executing jar and embedded tomcat.  Maintenance cost depends on the volume of metadata but should be reasonable.  
   + Both options will incur costs related to metadata curation.
 
 + **Pros**
 
-  + increases findability of data; 
-  + facilitates accessibility as data and metadata need to be accessible to be used in Faidare; 
-  + use of Brapi schema can help with interoperability and reusability
+  + Increases findability of data
+  + Facilitates accessibility as data and metadata need to be accessible to be used in Faidare
+  + Use of Brapi schema can help with interoperability and reusability
+  + Represents an ag/breeding domain specific tool, unlike other technologies with generic data structures
 
 + **Cons**
 
-  + Curating/structuring data and metadata to follow the BrAPI schema may take time.
-  + Using the generic indexing is an efficient workaround if the BrAPI endpoint development is too costly.
+  + Curating/structuring data and metadata to follow the BrAPI schema may take time
+  + Using the generic indexing is an efficient workaround if the BrAPI endpoint development is too costly
 
 ## Example use cases
 
 + Joining the existing federation
 
-  + A database curating plant genotype, phenotype, germplasm data and metadata wants to make their data more findable by the scientific community.
+  + A database curating plant genotype, phenotype, germplasm data and metadata wants to make their data more findable by the scientific community. By sending a request to the Faidare team and organizing their metadata in the BrAPI format, the database can join the public Faidare instance. Their data will be searchable along side all the other public Faidare resources.
 
 + Establishing a new federation 
 
-  + A group of data repositories with similar data types want to have a system for searching across all resources simultaneously. 
+  + A group of data repositories with similar data types want to have a system for searching across all resources simultaneously. They use the open source Faidare code to setup their own search server. Only data from selected resources will be displayed here. 
 
 ## FAIR Principles
 
