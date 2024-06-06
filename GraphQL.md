@@ -16,6 +16,7 @@
 + **Learn from an expert**
 
   + Recorded presentation from Asis Halab: <https://youtu.be/_cPAzI6lm6k>
+  + Slides: <https://docs.google.com/presentation/d/1L876T9SzntZaWMqm329Gdz2s4rMzCNfBXGG4HWWoA3I>
 
 + **More Information**
 

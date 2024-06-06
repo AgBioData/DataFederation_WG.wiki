@@ -14,6 +14,7 @@
 + **Learn from an expert**
 
   + A recorded presentation by Cyril Pommier: <https://youtu.be/a2Fetp2iZKA>
+  + Slides: <https://docs.google.com/presentation/d/1hM9hZqFVj5fi4kpKvL0YY3jB5nLuxUba>
 
 + **More Information**
 

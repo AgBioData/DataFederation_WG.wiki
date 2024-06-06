@@ -14,6 +14,7 @@
 + **Learn from an expert**
 
   + Recorded presentation from Peter Selby: <https://youtu.be/K8NQehzBTDA>
+  + Slides: <https://docs.google.com/presentation/d/1mGMWRnty_D-Ldqn2jNnI9rbVEzB1-LIA>
 
 + **More Information**
 

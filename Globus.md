@@ -14,6 +14,7 @@
 + **Learn from an expert**
 
   + Recorded presentation from Natasha Pavlovikj: <https://youtu.be/VduJropUrOw>
+  + Slides: <https://drive.google.com/file/d/1y3-AGURTgF9mQ4kzbAlid1-lQBF5aogT>
 
 + **More Information**
 

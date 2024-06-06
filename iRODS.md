@@ -16,6 +16,7 @@
 + **Learn from an expert**
 
   + A recorded presentation by Nirav Merchant: <https://youtu.be/BIAxUzWDM_g>
+  + Slides: <https://docs.google.com/presentation/d/1pONfAfrM8hf0vyXJoIsSJb9Al3PbEtwiDxrcm7jwHdo>
   + Many additional videos: <https://www.youtube.com/irodsconsortium>
 
 + **More Information**
